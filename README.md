@@ -6,7 +6,7 @@ Jekyll과 [Chirpy](https://github.com/cotes2020/jekyll-theme-chirpy)를 사용�
 
 1. 굿노트에서 공개할 페이지만 골라 필기와 함께 PDF로 내보낸 후 파일 앱에 저장합니다.
 2. [과목 폴더](https://github.com/JiinHong/jiinhong.github.io/tree/main/notes)를 열고 **Add file → Upload files**에서 PDF를 선택합니다.
-3. **Commit changes**로 main에 반영합니다. [배포](https://github.com/JiinHong/jiinhong.github.io/actions/workflows/pages-deploy.yml)가 끝나면 [CS 필기](https://jiinhong.github.io/notes/)에 자동으로 나타납니다.
+3. **Commit changes**로 main에 반영합니다. [배포](https://github.com/JiinHong/jiinhong.github.io/actions/workflows/pages-deploy.yml)가 끝나면 [CS Note](https://jiinhong.github.io/notes/)에 자동으로 나타납니다.
 
 예를 들어 `notes/운영체제/01 프로세스와 스레드.pdf`는 운영체제 목록에 ‘01 프로세스와 스레드’로 표시됩니다. 파일명 앞에 번호를 붙이면 수업 순서대로 정렬됩니다. [새 과목 추가 방법](notes/README.md)
 

@@ -1,0 +1,27 @@
+{% include note-subjects.html %}
+{% if subjects.size > 0 %}
+  {% assign notes_tab = site.tabs | where: 'url', '/notes/' | first %}
+  {% assign notes_url = notes_tab.url | relative_url %}
+  <section id="home-notes" aria-label="{{ notes_tab.title | escape }}">
+    <div class="notes-heading">
+      <h2>{{ notes_tab.title | escape }}</h2>
+      <a href="{{ notes_url }}">View all <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+    <div class="notes-preview" lang="ko">
+      {% for subject in subjects limit: 2 %}
+        <section>
+          <h3>
+            <a href="{{ notes_url }}#subject-{{ subject.name | slugify | escape }}">
+              {{ subject.name | escape }} <i class="fas fa-angle-right" aria-hidden="true"></i>
+            </a>
+          </h3>
+          <ul>
+            {% for pdf in subject.items limit: 3 %}
+              <li>{% include note-link.html pdf=pdf preview=true %}</li>
+            {% endfor %}
+          </ul>
+        </section>
+      {% endfor %}
+    </div>
+  </section>
+{% endif %}

@@ -1,0 +1,9 @@
+{% assign pdfs = '' | split: '' %}
+{% for file in site.static_files %}
+  {% assign prefix = file.path | slice: 0, 7 %}
+  {% assign extension = file.extname | downcase %}
+  {% if prefix == '/notes/' and extension == '.pdf' %}
+    {% assign pdfs = pdfs | push: file %}
+  {% endif %}
+{% endfor %}
+{% assign subjects = pdfs | sort: 'path' | group_by_exp: 'pdf', "pdf.path | remove_first: '/notes/' | split: '/' | pop | join: ' / ' | default: '기타'" %}
