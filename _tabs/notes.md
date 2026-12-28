@@ -43,7 +43,7 @@ order: 0
     {% endif %}
     <a class="notes-more" href="{{ '/categories/' | relative_url }}">주제별 글 보기 <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
   {% else %}
-    <p>굿노트에 정리한 필기입니다. 제목을 누르면 새 탭에서 PDF가 열립니다.</p>
+    <p>굿노트로 정리한 필기입니다. 보고 싶은 필기를 누르면 새 탭에서 PDF가 열립니다.</p>
     <div class="notes-tools" role="search" aria-label="CS 필기" hidden>
       <select aria-label="과목 선택">
         <option value="">모든 과목</option>
@@ -61,13 +61,16 @@ order: 0
         <ul>
           {% for pdf in subject.items %}
             {% assign href = pdf.path | url_encode | replace: '%2F', '/' | replace: '+', '%20' | prepend: site.baseurl %}
+            {% assign note_title = pdf.basename | replace: '_ ', ' · ' | escape %}
             <li>
-              <a href="{{ href | escape }}" target="_blank" rel="noopener">
+              <a class="note-link" href="{{ href | escape }}" type="application/pdf" target="_blank" rel="noopener">
                 <i class="far fa-file-pdf" aria-hidden="true"></i>
-                <span>{{ pdf.basename | escape }}</span>
-              </a>
-              <a href="{{ href | escape }}" download aria-label="{{ pdf.basename | escape }} PDF 저장">
-                <i class="fas fa-download" aria-hidden="true"></i> 저장
+                <span>{{ note_title }}</span>
+                <span class="note-action">
+                  PDF 보기
+                  <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                  <span class="visually-hidden">(새 탭)</span>
+                </span>
               </a>
             </li>
           {% endfor %}
