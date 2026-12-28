@@ -37,7 +37,7 @@ description: 안녕하세요. 백엔드 개발자 박진홍입니다. 공부한 
 **구름톤 딥다이브**
 : 백엔드 파트 <small class="text-muted float-end">2024.09 – 2025.03</small>
 
-**Endless Creation**<br>학술부장 · 백엔드 파트장<br><small>2023.09 – 현재</small>
-: 신입 부원을 위한 [C 언어 스터디](https://github.com/JiinHong/EC_C_study)를 이끌고 [동아리 홈페이지](https://endless-creation.netlify.app/Members)를 만들었습니다. 선배 100명에게 직접 연락해 졸업 후 진로를 조사하고 홈페이지에 소개했습니다. 그해 신입 부원은 전년의 두 배 이상으로 늘었습니다.
+**Endless Creation**
+: 학술부장 · 신입 부원을 위한 [C 언어 스터디](https://github.com/JiinHong/EC_C_study) · [동아리 홈페이지 제작](https://endless-creation.netlify.app/Members) <small class="text-muted float-end">2023.09 – 현재</small>
 
 </div>
