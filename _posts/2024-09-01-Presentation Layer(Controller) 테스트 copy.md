@@ -3,7 +3,7 @@
 layout: post
 title: Presentation Layer(Controller) 테스트
 date: 2024-09-01 00:00:00 +0800
-categories: [develop, testcode]
+categories: [끄적끄적]
 tags: [Sophomore, Testcode]
 
 ---

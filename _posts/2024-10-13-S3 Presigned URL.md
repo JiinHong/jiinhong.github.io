@@ -3,7 +3,7 @@
 layout: post
 title: S3 Presigned URL
 date: 2024-10-13 00:00:00 +0800
-categories: [develop, AWS]
+categories: [끄적끄적]
 tags: [AWS, S3]
 
 ---

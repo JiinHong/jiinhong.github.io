@@ -1,6 +1,6 @@
 ---
 icon: fas fa-info-circle
-order: 4
+order: -1
 description: 안녕하세요. 백엔드 개발자 박진홍입니다. 공부한 내용들을 손으로 정리하여 업로드하고 있습니다.
 ---
 

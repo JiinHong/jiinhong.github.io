@@ -1,10 +1,14 @@
 {% assign href = include.pdf.path | url_encode | replace: '%2F', '/' | replace: '+', '%20' | prepend: site.baseurl %}
 {% assign note_title = include.pdf.basename | replace: '_ ', ' · ' | escape %}
 <a class="note-link" href="{{ href | escape }}" type="application/pdf" target="_blank" rel="noopener">
-  {% unless include.preview %}<i class="far fa-file-pdf" aria-hidden="true"></i>{% endunless %}
+  {% if include.subject %}
+    <span>{{ include.subject | escape }}</span>
+  {% elsif include.preview != true %}
+    <i class="far fa-file-pdf" aria-hidden="true"></i>
+  {% endif %}
   <span>{{ note_title }}</span>
-  <span class="note-action">
-    {% unless include.preview %}PDF 보기{% endunless %}
+  <span class="note-action{% if include.subject %} small text-muted text-nowrap ms-1{% endif %}">
+    {% if include.subject %}CS Note{% elsif include.preview != true %}PDF 보기{% endif %}
     <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
     <span class="visually-hidden">(새 탭에서 PDF 열기)</span>
   </span>

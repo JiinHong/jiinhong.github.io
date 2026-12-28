@@ -1,0 +1,39 @@
+---
+layout: page
+---
+
+{% include lang.html %}
+{% assign month_format = site.data.locales[lang].df.archives.strftime | default: '/ %m' %}
+{% assign month_js = site.data.locales[lang].df.archives.dayjs | default: '/ MM' %}
+
+{% include note-subjects.html %}
+{% assign paths = pdfs | map: 'path' %}
+{% assign dated_notes = site.data.note_dates | where_exp: 'note', 'paths contains note.pdf' %}
+{% comment %}Start oldest first so the final reverse preserves the order of posts with equal timestamps.{% endcomment %}
+{% assign entries = site.posts | reverse | concat: dated_notes | sort: 'date' | reverse %}
+
+<div id="archives" class="pl-xl-3">
+  {% for entry in entries %}
+    {% assign year = entry.date | date: '%Y' %}
+    {% if year != last_year %}
+      {% unless forloop.first %}</ul>{% endunless %}
+      <time class="year lead d-block">{{ year }}</time>
+      <ul class="list-unstyled">
+      {% assign last_year = year %}
+    {% endif %}
+
+    {% assign ts = entry.date | date: '%s' %}
+    <li>
+      <span class="date day" data-ts="{{ ts }}" data-df="DD">{{ entry.date | date: '%d' }}</span>
+      <span class="date month small text-muted ms-1" data-ts="{{ ts }}" data-df="{{ month_js }}">{{ entry.date | date: month_format }}</span>
+      {% if entry.pdf %}
+        {% assign pdf = pdfs | where: 'path', entry.pdf | first %}
+        {% assign subject = pdf.path | remove_first: '/notes/' | split: '/' | pop | join: ' / ' | default: '기타' %}
+        {% include note-link.html pdf=pdf subject=subject %}
+      {% else %}
+        <a href="{{ entry.url | relative_url }}">{{ entry.title }}</a>
+      {% endif %}
+    </li>
+    {% if forloop.last %}</ul>{% endif %}
+  {% endfor %}
+</div>

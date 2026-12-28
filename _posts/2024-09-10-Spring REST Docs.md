@@ -3,7 +3,7 @@
 layout: post
 title: Spring REST Docs
 date: 2024-09-10 00:00:00 +0800
-categories: [develop, testcode]
+categories: [끄적끄적]
 tags: [Sophomore, Testcode]
 
 ---
