@@ -1,0 +1,51 @@
+#about-profile {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+#about-profile dl {
+  display: grid;
+  grid-template-columns: 34% minmax(0, 1fr);
+}
+
+#about-profile :is(dt, dd) {
+  border-top: 1px solid var(--btn-border-color);
+  padding-block: 1.25rem;
+  margin: 0;
+}
+
+#about-profile dt {
+  padding-right: 1rem;
+  font-size: 0.93rem;
+  font-weight: 400;
+}
+
+#about-profile dt strong {
+  color: var(--heading-color);
+  font-size: 1.12rem;
+}
+
+#about-profile dt small {
+  color: var(--text-muted-color);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.87rem;
+}
+
+#about-profile dd > :last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 767px) {
+  #about-profile dl {
+    display: block;
+  }
+
+  #about-profile dt {
+    padding: 1rem 0 0.5rem;
+  }
+
+  #about-profile dd {
+    border: 0;
+    padding: 0 0 1rem;
+  }
+}
