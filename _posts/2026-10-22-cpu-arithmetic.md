@@ -1,7 +1,7 @@
 ---
 title: "CPU 연산 원리 (덧셈, 곱셈, 나눗셈, 부동소수점)"
 date: 2026-10-22 23:01:00 +0900
-categories: [CS Study, 컴퓨터시스템구조]
+categories: [CS Study, computer architecture]
 tags: [컴퓨터구조, CPU, 부동소수점]
 description: "전가산기부터 곱셈과 나눗셈 회로, 단정밀도 부동소수점 덧셈까지 예제로 살펴봅니다."
 tistory_id: 37
@@ -160,4 +160,4 @@ _부동소수점 덧셈 전용 산술 유닛의 블록 다이어그램_
 
 ---
 
-**컴퓨터시스템구조** · [프로그램 성능](/posts/cpu-performance/) · [코드 실행 과정](/posts/from-c-to-cpu/)
+**computer architecture** · [프로그램 성능](/posts/cpu-performance/) · [코드 실행 과정](/posts/from-c-to-cpu/)

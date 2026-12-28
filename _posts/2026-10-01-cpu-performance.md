@@ -1,7 +1,7 @@
 ---
 title: "프로그램의 성능은 무엇이 결정할까?"
 date: 2026-10-01 15:30:00 +0900
-categories: [CS Study, 컴퓨터시스템구조]
+categories: [CS Study, computer architecture]
 tags: [컴퓨터구조, CPU, CPI]
 description: "응답 시간과 처리량부터 명령어 수, CPI, 클럭 주기까지 프로그램의 실행 시간을 결정하는 요소를 살펴봅니다."
 tistory_id: 35
@@ -191,4 +191,4 @@ David A. Patterson, John L. Hennessy, 『컴퓨터 구조 및 설계: 하드웨�
 
 ---
 
-**컴퓨터시스템구조** · [코드 실행 과정](/posts/from-c-to-cpu/) · [CPU 연산 원리](/posts/cpu-arithmetic/)
+**computer architecture** · [코드 실행 과정](/posts/from-c-to-cpu/) · [CPU 연산 원리](/posts/cpu-arithmetic/)

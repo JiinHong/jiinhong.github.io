@@ -1,7 +1,7 @@
 ---
 title: "우리가 작성한 코드는 CPU에서 어떻게 실행될까?"
 date: 2026-10-05 01:40:00 +0900
-categories: [CS Study, 컴퓨터시스템구조]
+categories: [CS Study, computer architecture]
 tags: [컴퓨터구조, CPU, MIPS]
 description: "C의 조건문과 함수 호출이 MIPS 명령어로 바뀌는 과정과 링커, 로더가 하는 일을 따라갑니다."
 tistory_id: 36
@@ -145,4 +145,4 @@ David A. Patterson, John L. Hennessy, 『컴퓨터 구조 및 설계: 하드웨�
 
 ---
 
-**컴퓨터시스템구조** · [프로그램 성능](/posts/cpu-performance/) · [CPU 연산 원리](/posts/cpu-arithmetic/)
+**computer architecture** · [프로그램 성능](/posts/cpu-performance/) · [CPU 연산 원리](/posts/cpu-arithmetic/)
