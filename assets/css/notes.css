@@ -38,18 +38,14 @@
   scroll-margin-top: 5rem;
 }
 
-#cs-notes section:target h2 {
-  color: var(--link-color);
-}
-
 #cs-notes h2 {
   font-size: 1.25rem;
-  margin: 1.75rem 0 0.75rem;
+  margin: 1.75rem 0 0.6rem;
 }
 
 #cs-notes ul {
-  margin: 0;
   padding: 0;
+  margin: 0;
   list-style: none;
   border-top: 1px solid var(--btn-border-color);
 }
@@ -60,43 +56,30 @@
 }
 
 #cs-notes li a {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  min-height: 48px;
-  padding: 0.85rem 0.5rem;
+  display: block;
+  padding: 0.6rem 0;
+}
+
+/* Chirpy changes the hover color of content links. Keep note links text-only. */
+#cs-notes a.note-link,
+#home-notes a,
+#archives a.note-link {
+  color: var(--note-color, var(--text-color)) !important;
   border: 0;
-  color: var(--heading-color);
+  background: none;
+  transition: none;
+  text-decoration: none;
+  text-underline-offset: 0.18em;
 }
 
-#cs-notes li i {
-  color: var(--link-color);
+#archives a.note-link,
+#home-notes .notes-heading a {
+  --note-color: var(--link-color);
 }
 
-#cs-notes .note-action {
-  display: inline-flex;
-  align-items: center;
-  margin-left: auto;
-  flex: none;
-  gap: 0.45rem;
-  color: var(--link-color);
-  font-size: 0.9rem;
-  white-space: nowrap;
-}
-
-#cs-notes .note-action i {
-  font-size: 0.8em;
-}
-
-#cs-notes .note-link:is(:hover, :focus-visible) {
-  background: color-mix(in srgb, var(--link-color) 7%, transparent);
-  color: var(--link-color);
-  border-bottom: 0;
-}
-
-@media (max-width: 480px) {
-  #cs-notes .note-link {
-    gap: 0.55rem;
-    padding-inline: 0.2rem;
-  }
+#cs-notes a.note-link:is(:hover, :focus-visible),
+#home-notes a:is(:hover, :focus-visible),
+#archives a.note-link:is(:hover, :focus-visible) {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
 }

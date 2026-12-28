@@ -5,19 +5,19 @@
   <section id="home-notes" aria-label="{{ notes_tab.title | escape }}">
     <div class="notes-heading">
       <h2>{{ notes_tab.title | escape }}</h2>
-      <a href="{{ notes_url }}">View all <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+      <a href="{{ notes_url }}">View all</a>
     </div>
     <div class="notes-preview" lang="ko">
-      {% for subject in subjects limit: 2 %}
+      {% for subject in subjects %}
         <section>
           <h3>
             <a href="{{ notes_url }}#subject-{{ subject.name | slugify | escape }}">
-              {{ subject.name | escape }} <i class="fas fa-angle-right" aria-hidden="true"></i>
+              {{ subject.name | escape }}
             </a>
           </h3>
           <ul>
-            {% for pdf in subject.items limit: 3 %}
-              <li>{% include note-link.html pdf=pdf preview=true %}</li>
+            {% for pdf in subject.items %}
+              <li>{% include note-link.html pdf=pdf %}</li>
             {% endfor %}
           </ul>
         </section>
