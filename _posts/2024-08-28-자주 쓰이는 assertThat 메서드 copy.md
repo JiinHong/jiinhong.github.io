@@ -5,7 +5,6 @@ title: 자주 쓰이는 assertThat 메서드
 date: 2024-08-28 00:00:00 +0800
 categories: [CS Study, testcode]
 tags: [Sophomore, Testcode]
-pin: true
 
 ---
 

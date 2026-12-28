@@ -3,9 +3,8 @@
 layout: post
 title: S3 Presigned URL
 date: 2024-10-13 00:00:00 +0800
-categories: [CS Study, database]
-tags: [Sophomore, database]
-pin: true
+categories: [develop, AWS]
+tags: [AWS, S3]
 
 ---
 
@@ -250,7 +249,7 @@ public class FileController implements FileControllerDocs{
 
 만들어놓은 request의 형식에 맞춰 POST 요청을 보내보면, 아래와 같이 URL(Presigned URL)과 filePath가 날아온다.  
 
-<img alt="1" src="https://github.com/JiinHong/jiinhong.github.io/blob/main/_posts/image-9.png?raw=true">  
+<img alt="1" src="/assets/img/posts/legacy/image-9.png">  
 
 이제 클라이언트는 이 URL로 이미지를 업로드하면 되고, filePath는 객체 생성 API에 전달해주면 되는 것이다.
 
