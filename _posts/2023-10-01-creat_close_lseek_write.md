@@ -3,7 +3,7 @@
 layout: post
 title: creat(), close(), lseek(), write()
 date: 2023-10-01 00:00:00 +0800
-categories: [끄적끄적, unix]
+categories: [끄적끄적]
 tags: [Sophomore]
 
 ---

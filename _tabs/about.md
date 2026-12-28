@@ -28,16 +28,16 @@ description: 안녕하세요. 백엔드 개발자 박진홍입니다. 공부한 
 
 ## Activities
 
-**멋쟁이사자처럼 12기**<br>백엔드<br><small>2024.03 – 2025.02</small>
-: [DrinkGuide](https://github.com/DrinkGuide) 팀으로 중앙해커톤에 참가해 300팀 중 8팀이 오르는 본선에 진출했습니다. 최종 프로젝트 **Lookie**에서는 Spring 기반 백엔드 개발을 이끌었습니다.
+**멋쟁이사자처럼 12기**
+: 백엔드 파트 <small class="text-muted float-end">2024.03 – 2025.02</small>
 
-**구름톤 유니브 3기**<br>백엔드<br><small>2024.08 – 2025.01</small>
-: 네컷 사진을 휴대폰에 모아 두는 [포켓네컷](https://github.com/9oormthonUniv-seoultech/PROJECT_TEAM_WEB_BE2)의 백엔드를 개발했습니다. [Spring 스터디](https://github.com/9oormthonUniv-seoultech/STUDY_SPRING_IS_COMING)에서는 팀원들과 책을 읽고 배운 내용을 블로그에 정리했습니다.
+**구름톤 유니브 3기**
+: 백엔드 파트 <small class="text-muted float-end">2024.08 – 2025.01</small>
 
-**구름톤 딥다이브**<br>백엔드<br><small>2024.09 – 2025.03</small>
-: [티켓 예매 프로젝트](https://github.com/Goorm-Study/goorm_ticket)에서 JMeter로 여러 요청을 동시에 보내 서버가 어떻게 처리하는지 확인했습니다. 동시성 제어를 공부하며 [데이터베이스 이상 현상 6가지]({% post_url 2024-10-03-데이터베이스의 대표적인 이상 현상 6가지 %})와 [트랜잭션 격리 수준 4가지]({% post_url 2024-09-26-트랜잭션 격리수준 %})를 정리했습니다.
+**구름톤 딥다이브**
+: 백엔드 파트 <small class="text-muted float-end">2024.09 – 2025.03</small>
 
 **Endless Creation**<br>학술부장 · 백엔드 파트장<br><small>2023.09 – 현재</small>
-: 신입 부원을 위한 [C 언어 스터디](https://github.com/JiinHong/EC_C_study)를 이끌고 [동아리 홈페이지](https://github.com/Endless-Creation-Official/EC_page)를 만들었습니다. 선배 100명에게 직접 연락해 졸업 후 진로를 조사하고 홈페이지에 소개했습니다. 그해 신입 부원은 전년의 두 배 이상으로 늘었습니다.
+: 신입 부원을 위한 [C 언어 스터디](https://github.com/JiinHong/EC_C_study)를 이끌고 [동아리 홈페이지](https://endless-creation.netlify.app/Members)를 만들었습니다. 선배 100명에게 직접 연락해 졸업 후 진로를 조사하고 홈페이지에 소개했습니다. 그해 신입 부원은 전년의 두 배 이상으로 늘었습니다.
 
 </div>
