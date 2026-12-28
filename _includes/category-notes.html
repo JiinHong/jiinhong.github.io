@@ -1,0 +1,33 @@
+{% include note-subjects.html %}
+{% if subjects.size > 0 %}
+  {% assign notes_tab = site.tabs | where: 'url', '/notes/' | first %}
+  {% assign notes_url = notes_tab.url | relative_url %}
+  <div class="card categories">
+    <div id="h_notes" class="card-header d-flex justify-content-between hide-border-bottom">
+      <span class="ms-2">
+        <i class="far fa-folder-open fa-fw" aria-hidden="true"></i>
+        <a href="{{ notes_url }}" class="mx-2">{{ notes_tab.title | escape }}</a>
+        <span class="text-muted small font-weight-light">
+          {{ subjects.size }} subject{% if subjects.size != 1 %}s{% endif %}, {{ pdfs.size }} note{% if pdfs.size != 1 %}s{% endif %}
+        </span>
+      </span>
+      <a href="#l_notes" class="category-trigger hide-border-bottom" data-bs-toggle="collapse"
+         aria-expanded="true" aria-controls="l_notes" aria-label="Toggle CS Note">
+        <i class="fas fa-fw fa-angle-down" aria-hidden="true"></i>
+      </a>
+    </div>
+    <div id="l_notes" class="collapse show">
+      <ul class="list-group">
+        {% for subject in subjects %}
+          <li class="list-group-item">
+            <i class="far fa-folder fa-fw" aria-hidden="true"></i>
+            <a class="mx-2" lang="ko" href="{{ notes_url }}#subject-{{ subject.name | slugify | escape }}">{{ subject.name | escape }}</a>
+            <span class="text-muted small font-weight-light">
+              {{ subject.items.size }} note{% if subject.items.size != 1 %}s{% endif %}
+            </span>
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+{% endif %}

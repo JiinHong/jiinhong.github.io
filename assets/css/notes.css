@@ -77,9 +77,10 @@
   --note-color: var(--link-color);
 }
 
-#cs-notes a.note-link:is(:hover, :focus-visible),
+#cs-notes a.note-link,
+#home-notes a.note-link,
 #home-notes a:is(:hover, :focus-visible),
-#archives a.note-link:is(:hover, :focus-visible) {
+#archives a.note-link {
   text-decoration: underline;
   text-decoration-thickness: 1px;
 }

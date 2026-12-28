@@ -1,9 +1,13 @@
-# Chirpy 6 renders its post list without the contents of index.html.
-# Insert the notes above the list while keeping the theme's pagination intact.
+# Chirpy 6 builds these lists directly from posts. Keep the theme's list layouts
+# and insert the corresponding notes section before each list.
 Jekyll::Hooks.register :site, :post_read do |site|
-  home = site.layouts['home']
-  next unless home
+  {
+    'home' => "{% if paginator.page == 1 %}{% include home-notes.html %}{% endif %}\n",
+    'categories' => "{% include category-notes.html %}\n"
+  }.each do |name, intro|
+    layout = site.layouts[name]
+    next if layout.nil? || layout.content.start_with?(intro)
 
-  intro = "{% if paginator.page == 1 %}{% include home-notes.html %}{% endif %}\n"
-  home.content = intro + home.content unless home.content.start_with?(intro)
+    layout.content = intro + layout.content
+  end
 end
